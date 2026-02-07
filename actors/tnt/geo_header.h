@@ -1,0 +1,10 @@
+extern const GeoLayout tnt_geo[];
+extern Lights1 tnt_tntmat_layer5_lights;
+extern u8 tnt_dissolve_i8[];
+extern u8 tnt_TNTsand_rgba16[];
+extern Vtx tnt_Cube_mesh_layer_5_vtx_cull[8];
+extern Vtx tnt_Cube_mesh_layer_5_vtx_0[40];
+extern Gfx tnt_Cube_mesh_layer_5_tri_0[];
+extern Gfx mat_tnt_tntmat_layer5[];
+extern Gfx mat_revert_tnt_tntmat_layer5[];
+extern Gfx tnt_Cube_mesh_layer_5[];

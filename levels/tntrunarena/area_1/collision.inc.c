@@ -1,0 +1,13 @@
+const Collision tntrunarena_area_1_collision[] = {
+	COL_INIT(),
+	COL_VERTEX_INIT(4),
+	COL_VERTEX(-3469, 0, 20000),
+	COL_VERTEX(20000, 0, 20000),
+	COL_VERTEX(20000, 0, -2835),
+	COL_VERTEX(-3469, 0, -2835),
+	COL_TRI_INIT(SURFACE_DEFAULT, 2),
+	COL_TRI(0, 1, 2),
+	COL_TRI(0, 2, 3),
+	COL_TRI_STOP(),
+	COL_END()
+};
